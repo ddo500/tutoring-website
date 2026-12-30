@@ -1,11 +1,44 @@
 ---
-title: "Tutoring Website"
+title: ""
+page-layout: full
 ---
 
-This is a Quarto website.
+::: hero-section
+# Tutoring & Med School Advising
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+Personalized 1-on-1 coaching in math, statistics, and science—plus clear, strategy-driven guidance for the medical school admissions cycle.
 
-```{r}
-1 + 1
-```
+[Book a Free Intro Call](get_started.qmd){.btn-primary-custom}
+:::
+
+## How I Can Help {#services}
+
+::::::: grid
+:::: {.g-col-12 .g-col-md-6}
+::: service-card
+### Academic Tutoring
+
+Structured, patient 1-on-1 instruction for high school and college students. We focus on building real intuition—not just memorizing formulas for the next test.
+
+- **Math:** Algebra, Geometry, Math 3, Precalculus, Calculus
+- **Data & Stats:** AP Statistics, Introductory College Stats, R & Python
+- **Sciences:** Biology & Pre-Med Prerequisite Coursework
+
+[View Tutoring Details →](tutoring.qmd)
+:::
+::::
+
+:::: {.g-col-12 .g-col-md-6}
+::: service-card
+### Med School Advising
+
+Honest, up-to-date strategy from a recent MD admit who just navigated the current cycle. Skip the overpriced corporate packages and get direct, actionable feedback.
+
+- **Application Strategy:** Data-driven school list building
+- **Writing:** Personal statement, Work & Activities, and secondary editing
+- **Interviews:** Traditional & MMI mock interview coaching
+
+[View Advising Details →](med_advising.qmd)
+:::
+::::
+:::::::

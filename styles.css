@@ -1,1 +1,152 @@
-/* css styles */
+/* Import Plus Jakarta Sans (navbar brand) & Merriweather (everything else) */
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+
+/* Overall color scheme & typography */
+body {
+  background-color: #EDEAD0;
+  color: #111111;
+  font-family: 'Merriweather', Georgia, serif;
+  line-height: 1.7;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Merriweather', Georgia, serif;
+  color: #111111;
+  font-weight: 700;
+}
+
+/* Links */
+a {
+  color: #111111;
+  text-decoration: underline;
+  text-decoration-color: #3F7175;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 2px;
+}
+
+a:hover {
+  color: #3F7175;
+}
+
+/* Navbar & footer */
+.navbar, footer.footer {
+  background-color: #EDEAD0 !important;
+  border-color: #111111;
+}
+
+.navbar {
+  border-bottom: 2px solid #111111;
+}
+
+.navbar-nav .nav-link {
+  color: #111111 !important;
+  font-family: 'Merriweather', Georgia, serif;
+  font-weight: 400;
+  text-decoration: none;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: #3F7175 !important;
+}
+
+/* Custom font for the top-left navbar title */
+.navbar-brand {
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+  font-weight: 800;
+  font-size: 1.2rem;
+  letter-spacing: -0.02em;
+  color: #111111 !important;
+  text-decoration: none;
+}
+
+/* Make "Get Started" in the navbar look like a crisp button */
+.navbar-nav .nav-link[href*="get_started"] {
+  background-color: #3F7175;
+  color: #EDEAD0 !important;
+  border: 2px solid #111111;
+  border-radius: 6px;
+  padding: 6px 16px !important;
+  margin-left: 10px;
+  font-weight: 700;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.navbar-nav .nav-link[href*="get_started"]:hover {
+  background-color: #111111;
+  color: #EDEAD0 !important;
+}
+
+/* Hero banner on homepage */
+.hero-section {
+  padding: 4rem 1.5rem 3rem 1.5rem;
+  text-align: center;
+  background-color: #EDEAD0;
+  border: 2px solid #111111;
+  border-radius: 12px;
+  margin-bottom: 2.5rem;
+  box-shadow: 6px 6px 0px #3F7175;
+}
+
+.hero-section h1 {
+  font-weight: 700;
+  font-size: 2.4rem;
+  margin-bottom: 1rem;
+  color: #111111;
+}
+
+/* Clean service cards */
+.service-card {
+  background-color: #EDEAD0;
+  border: 2px solid #111111;
+  border-radius: 10px;
+  padding: 1.75rem;
+  height: 100%;
+  box-shadow: 5px 5px 0px #111111;
+}
+
+/* Primary button (clear by default, teal on hover) */
+.btn-primary-custom {
+  background-color: transparent;
+  border: 2px solid #111111;
+  color: #111111 !important;
+  padding: 10px 22px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 700;
+  display: inline-block;
+  margin-top: 0.5rem;
+  box-shadow: none !important;
+  outline: none !important;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-primary-custom:focus,
+.btn-primary-custom:active {
+  background-color: transparent;
+  color: #111111 !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+.btn-primary-custom:hover {
+  background-color: #3F7175;
+  color: #EDEAD0 !important;
+}
+
+/* Footer */
+footer.footer {
+  border-top: 2px solid #111111;
+  color: #111111;
+}
+
+/* Profile headshot styling */
+.profile-photo {
+  width: 100%;
+  max-width: 280px;
+  border-radius: 12px;
+  border: 2px solid #111111;
+  box-shadow: 6px 6px 0px #3F7175;
+  display: block;
+  margin: 0 auto 1.5rem auto;
+}

@@ -1,16 +1,44 @@
 [
   {
+    "objectID": "med_advising.html",
+    "href": "med_advising.html",
+    "title": "Med School Advising",
+    "section": "",
+    "text": "Applying to medical school is expensive and stressful enough. I offer straightforward, individualized guidance rooted in the current admissions cycle—no generic templates or $5,000+ agency retainers.\n\nWays We Can Work Together\n\n\n\nSchool List Strategy\nUsing your GPA, MCAT, state residency, and experiences to build a balanced, realistic school list instead of donating secondary fees to poor-fit programs.\n\n\n\n\nEssay & Application Editing\nLine-by-line feedback on your Personal Statement, Work & Activities, and Secondaries so your narrative feels cohesive, specific, and unmistakably yours.\n\n\n\n\nMock Interviews\nRealistic practice for traditional one-on-one interviews, MMI stations, and recorded assessments (like Kira), paired with direct feedback on structure and delivery.\n\n\n\n\n\n\nWho This Is Best For\n\nFirst-time applicants looking for a clear roadmap before submitting primaries.\nReapplicants who want an honest audit of what held their previous application back.\nPre-meds who want fast, practical feedback without paying corporate consulting prices.\n\nBook an Advising Intro Call"
+  },
+  {
     "objectID": "about.html",
     "href": "about.html",
-    "title": "About",
+    "title": "About Me",
     "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "Hi, I’m Daniel—a UCLA Statistics graduate, private tutor, substitute teacher, and incoming medical student (Class of 2031).\nI’ve worked across every stage of education and clinical prep: from tutoring math and stats one-on-one to high school and college students, to working in multiple medical practices before earning multiple medical school acceptances for the upcoming cycle."
+  },
+  {
+    "objectID": "tutoring.html",
+    "href": "tutoring.html",
+    "title": "Academic Tutoring",
+    "section": "",
+    "text": "Whether you’re catching up in class, prepping for an upcoming exam, or trying to get ahead in math and statistics, sessions are tailored to your pace and current coursework.\n\nSubjects Offered\n\n\n\nHigh School Math\n\nAlgebra 1 & 2\nGeometry & Math 3\nPrecalculus & AP Calculus\n\n\n\n\n\nStatistics & Data\n\nAP Statistics\nCollege Intro Stats\n\n\n\n\n\nSciences\n\nHigh School Biology\nCollege Bio\n\n\n\n\n\n\n\nHow Sessions Work\n\nFree 15-Minute Intro Call: We review the student’s current syllabus, goals, and sticking points.\nWeekly 1-on-1 Sessions: Flexible scheduling online (Zoom with shared digital whiteboard) or in-person in the Irvine / Orange County area.\nClear Check-Ins: Parents and students get a quick recap of what we covered and what to practice before next week.\n\nSchedule a Free Intro Call"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Tutoring Website",
+    "title": "Tutoring & Med School Advising",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "Personalized 1-on-1 coaching in math, statistics, and science—plus clear, strategy-driven guidance for the medical school admissions cycle.\nBook a Free Intro Call"
+  },
+  {
+    "objectID": "index.html#services",
+    "href": "index.html#services",
+    "title": "Tutoring & Med School Advising",
+    "section": "How I Can Help",
+    "text": "How I Can Help\n\n\n\nAcademic Tutoring\nStructured, patient 1-on-1 instruction for high school and college students. We focus on building real intuition—not just memorizing formulas for the next test.\n\nMath: Algebra, Geometry, Math 3, Precalculus, Calculus\nData & Stats: AP Statistics, Introductory College Stats, R & Python\nSciences: Biology & Pre-Med Prerequisite Coursework\n\nView Tutoring Details →\n\n\n\n\nMed School Advising\nHonest, up-to-date strategy from a recent MD admit who just navigated the current cycle. Skip the overpriced corporate packages and get direct, actionable feedback.\n\nApplication Strategy: Data-driven school list building\nWriting: Personal statement, Work & Activities, and secondary editing\nInterviews: Traditional & MMI mock interview coaching\n\nView Advising Details →"
+  },
+  {
+    "objectID": "get_started.html",
+    "href": "get_started.html",
+    "title": "Get Started",
+    "section": "",
+    "text": "Ready to book a tutoring session or chat about your medical school application? Start with a free 15-minute intro call—no commitment required.\n\nOption 1: Book Directly\n(Replace the link below with your Calendly or Cal.com URL once you set it up.)\nSchedule a Free 15-Min Intro Call\n\n\n\nOption 2: Send a Quick Email\nIf you have a quick question about rates, availability, or essay turnaround times, email me directly with:\n\nWhether you’re looking for Academic Tutoring or Med School Advising\nYour current grade / application timeline\nA couple of times that work best for you\n\n📧 Email: your-email@example.com"
   }
 ]

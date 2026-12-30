@@ -3,18 +3,28 @@ project:
   output-dir: docs
 
 website:
-  title: "Tutoring Website"
+  title: "Daniel Prep & Advising"
   navbar:
+    background: light
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: tutoring.qmd
+        text: Academic Tutoring
+      - href: med_advising.qmd
+        text: Med School Advising
+      - href: about.qmd
+        text: About
+    right:
+      - href: get_started.qmd
+        text: "Get Started"
+  page-footer:
+    background: light
+    center: "© 2026 Daniel Do · Academic Tutoring & Med School Advising"
 
 format:
   html:
-    theme: cosmo
+    theme: flatly
     css: styles.css
-    toc: true
-
-editor: visual
-
+    toc: false
+    smooth-scroll: true

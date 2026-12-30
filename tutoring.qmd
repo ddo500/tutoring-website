@@ -1,0 +1,47 @@
+---
+title: "Academic Tutoring"
+---
+
+Whether you're catching up in class, prepping for an upcoming exam, or trying to get ahead in math and statistics, sessions are tailored to your pace and current coursework.
+
+### Subjects Offered
+
+::::::::: grid
+:::: {.g-col-12 .g-col-md-4}
+::: service-card
+#### High School Math
+
+- Algebra 1 & 2
+- Geometry & Math 3
+- Precalculus & AP Calculus
+:::
+::::
+
+:::: {.g-col-12 .g-col-md-4}
+::: service-card
+#### Statistics & Data
+
+- AP Statistics
+- College Intro Stats
+:::
+::::
+
+:::: {.g-col-12 .g-col-md-4}
+::: service-card
+#### Sciences
+
+- High School Biology
+- College Bio
+:::
+::::
+:::::::::
+
+<br>
+
+### How Sessions Work
+
+1.  **Free 15-Minute Intro Call:** We review the student's current syllabus, goals, and sticking points.
+2.  **Weekly 1-on-1 Sessions:** Flexible scheduling online (Zoom with shared digital whiteboard) or in-person in the Irvine / Orange County area.
+3.  **Clear Check-Ins:** Parents and students get a quick recap of what we covered and what to practice before next week.
+
+[Schedule a Free Intro Call](get_started.qmd){.btn-primary-custom}

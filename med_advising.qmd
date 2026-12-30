@@ -1,0 +1,43 @@
+---
+title: "Med School Advising"
+---
+
+Applying to medical school is expensive and stressful enough. I offer straightforward, individualized guidance rooted in the **current admissions cycle**—no generic templates or \$5,000+ agency retainers.
+
+### Ways We Can Work Together
+
+::::::::: grid
+:::: {.g-col-12 .g-col-md-4}
+::: service-card
+#### School List Strategy
+
+Using your GPA, MCAT, state residency, and experiences to build a balanced, realistic school list instead of donating secondary fees to poor-fit programs.
+:::
+::::
+
+:::: {.g-col-12 .g-col-md-4}
+::: service-card
+#### Essay & Application Editing
+
+Line-by-line feedback on your **Personal Statement**, **Work & Activities**, and **Secondaries** so your narrative feels cohesive, specific, and unmistakably yours.
+:::
+::::
+
+:::: {.g-col-12 .g-col-md-4}
+::: service-card
+#### Mock Interviews
+
+Realistic practice for traditional one-on-one interviews, MMI stations, and recorded assessments (like Kira), paired with direct feedback on structure and delivery.
+:::
+::::
+:::::::::
+
+<br>
+
+### Who This Is Best For
+
+- First-time applicants looking for a clear roadmap before submitting primaries.
+- Reapplicants who want an honest audit of what held their previous application back.
+- Pre-meds who want fast, practical feedback without paying corporate consulting prices.
+
+[Book an Advising Intro Call](get_started.qmd){.btn-primary-custom}

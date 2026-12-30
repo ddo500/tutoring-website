@@ -1,9 +1,15 @@
 ---
-title: "About"
+title: "About Me"
 ---
 
-About this site
+::::: {.grid .align-items-center}
+::: {.g-col-12 .g-col-md-4}
+![](images/website_photo.jpeg){.profile-photo alt="Daniel Do"}
+:::
 
-```{r}
-1 + 1
-```
+::: {.g-col-12 .g-col-md-8}
+Hi, I'm **Daniel**—a UCLA Statistics graduate, private tutor, substitute teacher, and incoming medical student (Class of 2031).
+
+I've worked across every stage of education and clinical prep: from tutoring math and stats one-on-one to high school and college students, to working in multiple medical practices before earning multiple medical school acceptances for the upcoming cycle.
+:::
+:::::
