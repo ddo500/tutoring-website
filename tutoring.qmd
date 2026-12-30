@@ -2,46 +2,58 @@
 title: "Academic Tutoring"
 ---
 
-Whether you're catching up in class, prepping for an upcoming exam, or trying to get ahead in math and statistics, sessions are tailored to your pace and current coursework.
+I offer 1-on-1 tutoring tailored to your syllabus, pacing, and upcoming exams—both online via Zoom and in person around Irvine.
 
-### Subjects Offered
+### Subjects & Pricing
+
+| Service | Format | Rate |
+|:-----------------------|:-----------------------|:-----------------------|
+| **AP Statistics & Math Tutoring** (Math 3, Algebra, Pre-Calc, Calculus, Intro Stats) | 1-on-1 Live Session (60 min) | **\$45 / hour** |
+| Biology (Intro, Honors, AP) | 1-on-1 Live Session (60 min) | **\$45 / hour** |
+
+*Not sure where to start? Reach out for a free 15-minute intro call to talk through goals and scheduling.*
+
+[Book a Free Intro Call](get_started.qmd){.btn-primary-custom}
+
+------------------------------------------------------------------------
+
+### How Sessions Work
 
 ::::::::: grid
 :::: {.g-col-12 .g-col-md-4}
 ::: service-card
-#### High School Math
+#### 1. Prep Ahead
 
-- Algebra 1 & 2
-- Geometry & Math 3
-- Precalculus & AP Calculus
+Send over photos of your worksheet, syllabus, or practice problems a day before so we jump straight into the material.
 :::
 ::::
 
 :::: {.g-col-12 .g-col-md-4}
 ::: service-card
-#### Statistics & Data
+#### 2. Break It Down
 
-- AP Statistics
-- College Intro Stats
+We work through concepts step by step, focusing on *why* methods work rather than memorizing formulas for a single quiz.
 :::
 ::::
 
 :::: {.g-col-12 .g-col-md-4}
 ::: service-card
-#### Sciences
+#### 3. Build Confidence
 
-- High School Biology
-- College Bio
+Sessions end with clear next steps and practice strategies so you feel prepared walking into the next test.
 :::
 ::::
 :::::::::
 
-<br>
+------------------------------------------------------------------------
 
-### How Sessions Work
+### Frequently Asked Questions
 
-1.  **Free 15-Minute Intro Call:** We review the student's current syllabus, goals, and sticking points.
-2.  **Weekly 1-on-1 Sessions:** Flexible scheduling online (Zoom with shared digital whiteboard) or in-person in the Irvine / Orange County area.
-3.  **Clear Check-Ins:** Parents and students get a quick recap of what we covered and what to practice before next week.
+**Do you tutor online or in person?**\
+Both. I meet online via Zoom and in person around Irvine.
 
-[Schedule a Free Intro Call](get_started.qmd){.btn-primary-custom}
+**How should students share homework before a session?**\
+Send over photos of the worksheet, syllabus, or practice problems a day before so we can jump straight into the material.
+
+**What is your cancellation policy?**\
+Life happens—just give at least 24 hours' notice if you need to reschedule.

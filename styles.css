@@ -1,12 +1,26 @@
 /* Import Plus Jakarta Sans (navbar brand) & Merriweather (everything else) */
 @import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
 
-/* Overall color scheme & typography */
+/* Outer background (subtle sand + dot grid on the sides) */
 body {
-  background-color: #EDEAD0;
+  background-color: #E3DFC0;
+  background-image: radial-gradient(#3F7175 0.75px, transparent 0.75px);
+  background-size: 22px 22px;
   color: #111111;
   font-family: 'Merriweather', Georgia, serif;
   line-height: 1.7;
+}
+
+/* Framed main content canvas */
+#quarto-content .content,
+main.content {
+  background-color: #EDEAD0;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 2.5rem 2.5rem 3.5rem 2.5rem;
+  border-left: 2px solid #111111;
+  border-right: 2px solid #111111;
+  min-height: calc(100vh - 120px);
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -25,7 +39,8 @@ a {
 }
 
 a:hover {
-  color: #3F7175;
+  color: #C06C52;
+  text-decoration-color: #C06C52;
 }
 
 /* Navbar & footer */
@@ -73,13 +88,13 @@ a:hover {
 }
 
 .navbar-nav .nav-link[href*="get_started"]:hover {
-  background-color: #111111;
+  background-color: #C06C52;
   color: #EDEAD0 !important;
 }
 
 /* Hero banner on homepage */
 .hero-section {
-  padding: 4rem 1.5rem 3rem 1.5rem;
+  padding: 3.5rem 2rem 3rem 2rem;
   text-align: center;
   background-color: #EDEAD0;
   border: 2px solid #111111;
@@ -102,7 +117,56 @@ a:hover {
   border-radius: 10px;
   padding: 1.75rem;
   height: 100%;
-  box-shadow: 5px 5px 0px #111111;
+  box-shadow: 5px 5px 0px #C06C52;
+}
+
+/* Profile headshot styling */
+.profile-photo {
+  width: 100%;
+  max-width: 280px;
+  border-radius: 12px;
+  border: 2px solid #111111;
+  box-shadow: 6px 6px 0px #3F7175;
+  display: block;
+  margin: 0 auto 1.5rem auto;
+}
+
+/* Custom table styling (fixes white Bootstrap tables) */
+table.table,
+table {
+  background-color: #EDEAD0 !important;
+  color: #111111 !important;
+  border: 2px solid #111111;
+  border-radius: 8px;
+  overflow: hidden;
+  border-collapse: separate;
+  border-spacing: 0;
+  box-shadow: 5px 5px 0px #3F7175;
+  margin-bottom: 1.75rem;
+  width: 100%;
+}
+
+table thead th {
+  background-color: #3F7175 !important;
+  color: #EDEAD0 !important;
+  border-bottom: 2px solid #111111 !important;
+  font-weight: 700;
+  padding: 0.75rem 1rem;
+}
+
+table tbody td {
+  background-color: #EDEAD0 !important;
+  color: #111111 !important;
+  border-bottom: 1px solid #111111 !important;
+  padding: 0.75rem 1rem;
+}
+
+table tbody tr:last-child td {
+  border-bottom: none !important;
+}
+
+table tbody tr:hover td {
+  background-color: #E3DFC0 !important;
 }
 
 /* Primary button (clear by default, teal on hover) */
@@ -138,15 +202,4 @@ a:hover {
 footer.footer {
   border-top: 2px solid #111111;
   color: #111111;
-}
-
-/* Profile headshot styling */
-.profile-photo {
-  width: 100%;
-  max-width: 280px;
-  border-radius: 12px;
-  border: 2px solid #111111;
-  box-shadow: 6px 6px 0px #3F7175;
-  display: block;
-  margin: 0 auto 1.5rem auto;
 }

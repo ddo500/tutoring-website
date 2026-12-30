@@ -8,8 +8,46 @@ title: "About Me"
 :::
 
 ::: {.g-col-12 .g-col-md-8}
-Hi, I'm **Daniel**—a UCLA Statistics graduate, private tutor, substitute teacher, and incoming medical student (Class of 2031).
+Hi, I'm **Daniel Do**—a UCLA Statistics graduate, private tutor, substitute teacher, and incoming medical student (Class of 2031).
 
-I've worked across every stage of education and clinical prep: from tutoring math and stats one-on-one to high school and college students, to working in multiple medical practices before earning multiple medical school acceptances for the upcoming cycle.
+I've worked across education and clinical care: tutoring math and statistics one-on-one, teaching high school classes, working in outpatient ophthalmology and mobile wound care, and earning multiple medical school acceptances on a compressed nontraditional timeline.
 :::
 :::::
+
+------------------------------------------------------------------------
+
+### Background at a Glance
+
+::::::::: grid
+:::: {.g-col-12 .g-col-md-4}
+::: service-card
+#### Education & Data
+
+- **UCLA**, B.S. in Statistics
+- Background in R, Python, and clinical research data analysis
+- Incoming medical student, Class of 2031
+:::
+::::
+
+:::: {.g-col-12 .g-col-md-4}
+::: service-card
+#### Teaching & Mentoring
+
+- Private academic tutor (AP Statistics, Math 3, Algebra, Calculus)
+- High school substitute teacher & after-school instructor
+- Former Kumon & adult ESL tutor
+:::
+::::
+
+:::: {.g-col-12 .g-col-md-4}
+::: service-card
+#### Clinical Experience
+
+- Ophthalmic technician in high-volume clinic
+- Mobile wound care medical assistant
+- Free clinic & hospice volunteering
+:::
+::::
+:::::::::
+
+[Get Started](get_started.qmd){.btn-primary-custom}

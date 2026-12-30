@@ -1,44 +1,99 @@
 ---
 title: ""
-page-layout: full
 ---
 
-::: hero-section
-# Tutoring & Med School Advising
+:::::: hero-section
+::::: {.grid .align-items-center}
+::: {.g-col-12 .g-col-md-4}
+![](images/website_photo.jpeg){.profile-photo alt="Daniel Do"}
+:::
+
+::: {.g-col-12 .g-col-md-8 style="text-align: left;"}
+# Tutoring & Med School Admissions Advising
 
 Personalized 1-on-1 coaching in math, statistics, and science—plus clear, strategy-driven guidance for the medical school admissions cycle.
 
 [Book a Free Intro Call](get_started.qmd){.btn-primary-custom}
 :::
+:::::
+::::::
 
-## How I Can Help {#services}
+### Quick Stats
+
+::::::::::: {.grid .text-center}
+:::: {.g-col-6 .g-col-md-3}
+::: service-card
+**UCLA**\
+B.S. in Statistics
+:::
+::::
+
+:::: {.g-col-6 .g-col-md-3}
+::: service-card
+**2027**\
+Incoming Medical Student
+:::
+::::
+
+:::: {.g-col-6 .g-col-md-3}
+::: service-card
+**1-on-1**\
+Tailored Coaching
+:::
+::::
+
+:::: {.g-col-6 .g-col-md-3}
+::: service-card
+**Irvine / Zoom**\
+In-Person & Online
+:::
+::::
+:::::::::::
+
+------------------------------------------------------------------------
+
+### How I Can Help
 
 ::::::: grid
 :::: {.g-col-12 .g-col-md-6}
 ::: service-card
-### Academic Tutoring
+#### Academic Tutoring
 
-Structured, patient 1-on-1 instruction for high school and college students. We focus on building real intuition—not just memorizing formulas for the next test.
+Focused 1-on-1 sessions in AP Statistics, Math 3, Algebra, Pre-Calculus, Calculus, introductory college statistics, and biology. Built around your syllabus, pace, and upcoming exams.
 
-- **Math:** Algebra, Geometry, Math 3, Precalculus, Calculus
-- **Data & Stats:** AP Statistics, Introductory College Stats, R & Python
-- **Sciences:** Biology & Pre-Med Prerequisite Coursework
-
-[View Tutoring Details →](tutoring.qmd)
+**\$45 / hour**\
+[Explore Tutoring](tutoring.qmd){.btn-primary-custom}
 :::
 ::::
 
 :::: {.g-col-12 .g-col-md-6}
 ::: service-card
-### Med School Advising
+#### Medical School Advising
 
-Honest, up-to-date strategy from a recent MD admit who just navigated the current cycle. Skip the overpriced corporate packages and get direct, actionable feedback.
+Strategy-driven support for personal statements, AMCAS/AACOMAS activities, secondary essays, school lists, MCAT study planning, and mock interviews.
 
-- **Application Strategy:** Data-driven school list building
-- **Writing:** Personal statement, Work & Activities, and secondary editing
-- **Interviews:** Traditional & MMI mock interview coaching
+**Starting at \$40**\
+[Explore Advising](med_advising.qmd){.btn-primary-custom}
+:::
+::::
+:::::::
 
-[View Advising Details →](med_advising.qmd)
+------------------------------------------------------------------------
+
+### What Students & Families Say
+
+::::::: grid
+:::: {.g-col-12 .g-col-md-6}
+::: service-card
+*"Daniel breaks down math in a way that actually sticks. My grade went up within a few weeks and I finally feel confident going into tests."*\
+— **High School Student, Irvine**
+:::
+::::
+
+:::: {.g-col-12 .g-col-md-6}
+::: service-card
+*"Patient, prepared, and easy to communicate with. He makes tough concepts approachable and keeps sessions focused."*\
+— **Parent of Tutoring Student**
 :::
 ::::
 :::::::

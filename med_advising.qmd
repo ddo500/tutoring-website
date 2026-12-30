@@ -1,43 +1,80 @@
 ---
-title: "Med School Advising"
+title: "Medical School Admissions Advising"
 ---
 
-Applying to medical school is expensive and stressful enough. I offer straightforward, individualized guidance rooted in the **current admissions cycle**—no generic templates or \$5,000+ agency retainers.
+### My Journey to Medicine
 
-### Ways We Can Work Together
+My path to medicine was a little nontraditional. I originally started out pursuing a career in finance and statistics, thinking I'd end up on the quantitative side of business. It was experiences within my own family that shifted my perspective and motivated me to pursue medicine instead.
+
+I didn't officially start pre-med until the year before I graduated—and a year later, I was accepted to medical school. Going through that compressed timeline meant I had to learn fast, cut out the noise, and figure out what actually moves the needle in the medical school admissions process. Now I help other applicants do the same without the guesswork.
+
+------------------------------------------------------------------------
+
+### Medical School Admissions Timeline
+
+| Timeframe | Stage | What to Focus On |
+|:-----------------------|:-----------------------|:-----------------------|
+| **Late May** | Primary Application Opens | Submit AMCAS/AACOMAS early so verification finishes quickly. |
+| **June – September** | Secondary Applications | Pre-write prompts and aim for a 1–2 week turnaround on each school. |
+| **September – December** | Peak Interview Season | Most interview invites are sent out and completed during this window. |
+| **January – April** | Late Interviews & Waitlist Movement | Remaining interview invites go out; final updates, letters of interest, and waitlist movement pick up. |
+
+------------------------------------------------------------------------
+
+### Advising Services
 
 ::::::::: grid
 :::: {.g-col-12 .g-col-md-4}
 ::: service-card
-#### School List Strategy
+#### Writing & Storytelling
 
-Using your GPA, MCAT, state residency, and experiences to build a balanced, realistic school list instead of donating secondary fees to poor-fit programs.
+- **Personal Statement Review:** Clarify your core narrative, voice, structure, and flow with line-level edits and big-picture feedback.
+- **Secondary Essays:** Build "response buckets" and reusable frameworks so you can write authentic, specific essays without burning out.
 :::
 ::::
 
 :::: {.g-col-12 .g-col-md-4}
 ::: service-card
-#### Essay & Application Editing
+#### Planning & Strategy
 
-Line-by-line feedback on your **Personal Statement**, **Work & Activities**, and **Secondaries** so your narrative feels cohesive, specific, and unmistakably yours.
+- **Pre-Med Roadmap:** Coursework planning, clinical/research/service strategy, and gap-year or nontraditional timelines.
+- **MCAT Study Strategy:** When to take the exam, resource selection, and building a realistic weekly schedule.
 :::
 ::::
 
 :::: {.g-col-12 .g-col-md-4}
 ::: service-card
-#### Mock Interviews
+#### Application & Interviews
 
-Realistic practice for traditional one-on-one interviews, MMI stations, and recorded assessments (like Kira), paired with direct feedback on structure and delivery.
+- **AMCAS/AACOMAS Activities:** Selecting "Most Meaningful" experiences and avoiding repetition with your personal statement.
+- **School List Strategy:** Assessing competitiveness, mission fit, and state ties to build a balanced list.
+- **Interview Prep:** Traditional and behavioral mock interviews with delivery feedback.
 :::
 ::::
 :::::::::
 
-<br>
+------------------------------------------------------------------------
 
-### Who This Is Best For
+### Advising Pricing
 
-- First-time applicants looking for a clear roadmap before submitting primaries.
-- Reapplicants who want an honest audit of what held their previous application back.
-- Pre-meds who want fast, practical feedback without paying corporate consulting prices.
+| Service | What's Included | Rate |
+|:-----------------------|:-----------------------|:-----------------------|
+| **Written Review** | Detailed line-level edits + big-picture feedback (no live meeting) | **\$50** |
+| **Written Feedback + Live Review** | Full written edits + 30-minute live call to talk through revisions | **\$85** |
+| **Live 1-on-1 Focus Session (30 min)** | Brainstorming, school list, MCAT planning, or quick Q&A | **\$40** |
+| **Live 1-on-1 Focus Session (60 min)** | Deep-dive strategy, roadmap planning, or mock interview | **\$70** |
 
-[Book an Advising Intro Call](get_started.qmd){.btn-primary-custom}
+[Book a Free Intro Call](get_started.qmd){.btn-primary-custom}
+
+------------------------------------------------------------------------
+
+### Frequently Asked Questions
+
+**Can I book single-hour sessions instead of a full package?**\
+Yes—you can book one-off sessions for essay feedback, mock interviews, or application strategy whenever you need them.
+
+**What is your turnaround time on essay edits?**\
+Typically 48–72 hours with detailed inline comments and a brief follow-up call if you'd like to talk through revisions.
+
+**When should I start working on my application?**\
+Ideally 2–3 months before the primary opens in late May, though I also work with applicants who are already mid-cycle on secondaries or interview prep.
